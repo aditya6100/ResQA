@@ -1,43 +1,86 @@
-# ResQAI: AI Disaster Response Agent
+<div align="center">
 
-This project is a prototype implementation of **ResQAI**, an AI agent designed to monitor, analyze, and respond to disaster-related distress signals from text messages. Its primary goal is to assist emergency responders by prioritizing incidents, identifying locations, and generating actionable response plans.
+# ResQAI: AI Disaster Response Agent 🚨
+
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+![Python 3.x](https://img.shields.io/badge/Python-3.x-blue.svg)
+![Built with Gemini](https://img.shields.io/badge/Built%20with-Gemini-blueviolet)
+
+</div>
+
+> A command-line prototype of an AI agent that monitors, analyzes, and generates response plans for disaster-related distress signals.
+
+---
+
+### Table of Contents
+
+- [About The Project](#about-the-project)
+- [Key Features](#key-features)
+- [Getting Started](#getting-started)
+  - [Prerequisites](#prerequisites)
+  - [Installation](#installation)
+- [Usage](#usage)
+- [Contributing](#contributing)
+- [License](#license)
+- [Acknowledgments](#acknowledgments)
+
+---
+
+## About The Project
+
+This project is a prototype implementation of **ResQAI**, an AI agent designed to process distress signals from text messages. Its primary goal is to assist emergency responders by prioritizing incidents, identifying locations, and generating actionable response plans, all presented in a clean, structured JSON format suitable for dashboards and APIs.
 
 This script is a simplified, self-contained version of the agent's logic, ready to be integrated into a larger system or used as a standalone tool.
 
-## Core Responsibilities
+## Key Features
 
-1.  **Distress Detection**: Determines if a message is a genuine emergency and identifies the disaster type (e.g., Flood, Fire, Medical).
-2.  **Urgency Classification**: Classifies the incident's severity as HIGH, MEDIUM, or LOW.
-3.  **Entity Extraction**: Extracts key information like the number of people affected and risk factors.
-4.  **Geo-Location Processing**: Infers the location from the text and provides simulated coordinates.
-5.  **Resource Recommendation**: Suggests nearby emergency resources based on a simulated database.
-6.  **Action Plan Generation**: Creates a clear, step-by-step response plan.
-7.  **Structured JSON Output**: Presents all insights in a clean, structured JSON format suitable for dashboards and APIs.
+- [x] **Distress Detection**: Identifies disaster type (e.g., Flood, Fire, Medical).
+- [x] **Urgency Classification**: Classifies incident severity as HIGH, MEDIUM, or LOW.
+- [x] **Entity Extraction**: Extracts key information like the number of people affected.
+- [x] **Geo-Location Processing**: Infers locations and provides simulated coordinates.
+- [x] **Resource Recommendation**: Suggests nearby emergency resources from a mock database.
+- [x] **Action Plan Generation**: Creates a clear, step-by-step response plan.
+- [x] **Structured JSON Output**: Presents all insights in a machine-readable format.
 
-## How to Run
+---
 
-This script is designed to be run from the command line, taking the distress message as an argument.
+## Getting Started
+
+Follow these steps to get a local copy up and running.
 
 ### Prerequisites
 
--   Python 3.x
+- Python 3.x
 
-### Execution
+### Installation
 
-1.  Clone the repository and navigate to the project directory.
-2.  Run the script with a message in quotes:
+1. Clone the repo:
+   ```sh
+   git clone https://github.com/aditya6100/ResQA.git
+   ```
+2. Navigate to the project directory:
+   ```sh
+   cd ResQA
+   ```
 
-    ```bash
-    python resqai_agent.py "Your distress message here"
-    ```
+---
 
-### Example
+## Usage
 
-```bash
+The script is designed to be run from the command line, taking the distress message as a single string argument.
+
+**Command:**
+```sh
+python resqai_agent.py "Your distress message here"
+```
+
+**Example:**
+```sh
 python resqai_agent.py "Flood water rising near Kolhapur bridge, 3 people stuck in house"
 ```
 
-### Example Output
+<details>
+<summary>Click to see Example JSON Output</summary>
 
 ```json
 {
@@ -93,3 +136,29 @@ python resqai_agent.py "Flood water rising near Kolhapur bridge, 3 people stuck 
   "ui_alert_level": "red"
 }
 ```
+</details>
+
+---
+
+## Contributing
+
+Contributions are what make the open-source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
+
+1. Fork the Project
+2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the Branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+---
+
+## License
+
+Distributed under the MIT License. See `LICENSE` for more information.
+
+---
+
+## Acknowledgments
+
+* This project was created and bootstrapped by Google's Gemini.
+* Shields.io for the awesome badges.
